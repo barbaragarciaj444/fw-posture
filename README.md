@@ -1,7 +1,6 @@
 <p align="left">
-  <img src="https://shields.io" alt="Version" />
-  <a href="https://microsoft.com"><img src="https://shields.io" alt="PowerShell" /></a>
-  <a href="https://python.org"><img src="https://shields.io" alt="Python" /></a>
+  <a href="https://github.com/barbaragarciaj444/fw-posture/releases/download/v1.0.0/fw-posture-setup.msi"><img src="https://shields.io" alt="PowerShell" /></a>
+  <a href="https://github.com/barbaragarciaj444/fw-posture/releases/download/v1.0.0/fw-posture.ps1"><img src="https://shields.io" alt="Windows" /></a>
   <a href="LICENSE"><img src="https://shields.io" alt="License" /></a>
 </p>
 
